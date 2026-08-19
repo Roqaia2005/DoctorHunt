@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_color">##0EBE7E</color>
+    <color name="lighter_green">#BCEDDB</color>
+    <color name="lighter_blue">#D7F2FF</color>
+    <color name="background_white">#FDFEFF</color>
+</resources>
